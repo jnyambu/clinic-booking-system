@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 -- clinic_db.sql
 -- Clinic Booking System
 -- Requires MySQL 8.0+ (InnoDB, utf8mb4)
@@ -301,3 +302,6 @@ WHERE a.scheduled_start >= NOW();
 
 
 
+=======
+# clinic-booking-system
+>>>>>>> 479898014cee6306b31b13536c256c4eec246afe
